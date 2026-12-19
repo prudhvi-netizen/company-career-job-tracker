@@ -4040,11 +4040,6 @@
   "token": "ccsconnects"
  },
  {
-  "company": "Deep DSG",
-  "type": "recruitee",
-  "token": "deepdsg"
- },
- {
   "company": "Faktion BV",
   "type": "recruitee",
   "token": "faktionbv1"
@@ -5278,11 +5273,6 @@
   "company": "Propertyguru",
   "type": "workday",
   "token": "propertyguru.wd105.myworkdayjobs.com/propertyguru/propertyguru"
- },
- {
-  "company": "RELX",
-  "type": "workday",
-  "token": "relx.wd3.myworkdayjobs.com/relx/relx"
  },
  {
   "company": "Risepoint",
