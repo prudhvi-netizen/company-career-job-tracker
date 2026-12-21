@@ -4220,11 +4220,6 @@
   "token": "nucleusteq"
  },
  {
-  "company": "ODC - SmartMessage",
-  "type": "breezy",
-  "token": "smartmessage"
- },
- {
   "company": "Support Services Group",
   "type": "breezy",
   "token": "ssg-corp"
@@ -4468,11 +4463,6 @@
   "company": "Rebel and Bird",
   "type": "teamtailor",
   "token": "rebelbird"
- },
- {
-  "company": "Rebtel",
-  "type": "teamtailor",
-  "token": "rebtel"
  },
  {
   "company": "RUSH",
