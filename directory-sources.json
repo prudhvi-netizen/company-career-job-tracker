@@ -790,11 +790,6 @@
   "token": "pluralis-research"
  },
  {
-  "company": "Polymarket",
-  "type": "ashby",
-  "token": "polymarket"
- },
- {
   "company": "Post.",
   "type": "ashby",
   "token": "post"
@@ -1363,11 +1358,6 @@
   "company": "AST SpaceMobile",
   "type": "greenhouse",
   "token": "astspacemobile"
- },
- {
-  "company": "Atomic Machines",
-  "type": "greenhouse",
-  "token": "atomicmachines"
  },
  {
   "company": "Atoms",
@@ -2128,11 +2118,6 @@
   "company": "KRAFTON Americas",
   "type": "greenhouse",
   "token": "kraftonamericas"
- },
- {
-  "company": "Kyowa Kirin North America",
-  "type": "greenhouse",
-  "token": "kyowakirinusa90"
  },
  {
   "company": "Labelbox",
@@ -3355,11 +3340,6 @@
   "token": "hopscotchprimarycare"
  },
  {
-  "company": "Wheelhouse",
-  "type": "greenhouse",
-  "token": "wheelhouse"
- },
- {
   "company": "Capital Bank",
   "type": "greenhouse",
   "token": "capitalbank"
@@ -3443,11 +3423,6 @@
   "company": "In The Pocket",
   "type": "greenhouse",
   "token": "inthepocket"
- },
- {
-  "company": "Interwell Health",
-  "type": "greenhouse",
-  "token": "interwellhealth"
  },
  {
   "company": "Lexington Medical, Inc.",
@@ -5073,11 +5048,6 @@
   "company": "soweloconsulting",
   "type": "jazzhr",
   "token": "soweloconsulting"
- },
- {
-  "company": "Space Dynamics Laboratory",
-  "type": "jazzhr",
-  "token": "spacedynamicslaboratory"
  },
  {
   "company": "summittechnologygroup",
