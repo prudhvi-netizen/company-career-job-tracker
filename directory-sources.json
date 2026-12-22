@@ -1650,11 +1650,6 @@
   "token": "diligentcorporation"
  },
  {
-  "company": "Diligent Robotics",
-  "type": "greenhouse",
-  "token": "diligentrobotics"
- },
- {
   "company": "Discord",
   "type": "greenhouse",
   "token": "discord"
@@ -3338,11 +3333,6 @@
   "company": "Hopscotch Primary Care",
   "type": "greenhouse",
   "token": "hopscotchprimarycare"
- },
- {
-  "company": "Capital Bank",
-  "type": "greenhouse",
-  "token": "capitalbank"
  },
  {
   "company": "ClinChoice",
