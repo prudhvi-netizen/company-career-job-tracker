@@ -50,11 +50,6 @@
   "token": "alohi"
  },
  {
-  "company": "Apiphany",
-  "type": "ashby",
-  "token": "apiphany"
- },
- {
   "company": "Arena Intelligence, Inc.",
   "type": "ashby",
   "token": "arena"
@@ -508,11 +503,6 @@
   "company": "Known",
   "type": "ashby",
   "token": "known"
- },
- {
-  "company": "Krea",
-  "type": "ashby",
-  "token": "krea"
  },
  {
   "company": "Lambda",
@@ -1243,11 +1233,6 @@
   "company": "Airbnb",
   "type": "greenhouse",
   "token": "airbnb"
- },
- {
-  "company": "Airia",
-  "type": "greenhouse",
-  "token": "airia"
  },
  {
   "company": "Akuna Capital",
@@ -4305,11 +4290,6 @@
   "token": "global66"
  },
  {
-  "company": "Goodgame Studios",
-  "type": "teamtailor",
-  "token": "goodgamestudios"
- },
- {
   "company": "Gravitee",
   "type": "teamtailor",
   "token": "graviteetopcoltd"
@@ -4993,11 +4973,6 @@
   "company": "Red Arch Solutions",
   "type": "jazzhr",
   "token": "redarchsolutions"
- },
- {
-  "company": "Scene+",
-  "type": "jazzhr",
-  "token": "scene"
  },
  {
   "company": "simisinc",
