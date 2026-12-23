@@ -275,11 +275,6 @@
   "token": "duck-duck-go"
  },
  {
-  "company": "Dyna Robotics",
-  "type": "ashby",
-  "token": "dyna-robotics"
- },
- {
   "company": "Dyneti",
   "type": "ashby",
   "token": "dyneti"
@@ -2505,11 +2500,6 @@
   "token": "similarweb"
  },
  {
-  "company": "simplisafe",
-  "type": "greenhouse",
-  "token": "simplisafe"
- },
- {
   "company": "Sixfold",
   "type": "greenhouse",
   "token": "sixfold"
@@ -2930,11 +2920,6 @@
   "token": "biocatch"
  },
  {
-  "company": "Biointellisense",
-  "type": "lever",
-  "token": "biointellisense"
- },
- {
   "company": "BlueCloud Services, Inc.",
   "type": "lever",
   "token": "blue"
@@ -3058,11 +3043,6 @@
   "company": "Jeeves",
   "type": "lever",
   "token": "tryjeeves"
- },
- {
-  "company": "Kitware",
-  "type": "lever",
-  "token": "kitware"
  },
  {
   "company": "KlearNow.ai",
@@ -5083,11 +5063,6 @@
   "company": "VivSoft Technologies",
   "type": "jazzhr",
   "token": "vivsofttechnologiesfa"
- },
- {
-  "company": "West 4th Strategy",
-  "type": "jazzhr",
-  "token": "west4thstrategy"
  },
  {
   "company": "WonderBotz",
